@@ -1,0 +1,10 @@
+flask
+flask-cors
+google-generativeai
+spacy
+pypdf
+python-docx
+sentence-transformers
+language_tool_python
+torch
+python-dotenv

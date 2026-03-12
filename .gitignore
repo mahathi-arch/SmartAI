@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment files - NEVER commit these, they contain secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+client/build/
+client/dist/
+
+# Logs
+*.log
+error.log
+error_full.txt
+logs/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads / generated files
+server/uploads/
+
+# AI service temp files
+dns.txt
